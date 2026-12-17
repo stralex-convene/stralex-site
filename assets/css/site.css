@@ -380,8 +380,8 @@ a { color: inherit; }
   line-height: 1;
   color: var(--jaune);
 }
-.etape__chevron h4 {
-  margin: 0;
+.etape__titre {
+  display: block;
   font-family: var(--sans);
   font-size: 1.0625rem;
   font-weight: 600;
@@ -468,6 +468,22 @@ a { color: inherit; }
 @media (min-width: 820px) { .mandat__resume { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .mandat__resume dt { font-size: 0.9375rem; font-weight: 600; color: var(--jaune); }
 .mandat__resume dd { margin: 0.3rem 0 0; color: rgba(255, 255, 255, 0.92); max-width: 32rem; }
+.sous-parcours + .sous-parcours { margin-top: clamp(2.75rem, 5vw, 3.75rem); }
+.sous-parcours__tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 2rem;
+  margin-bottom: 1.25rem;
+}
+.sous-parcours__tete h4 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.45rem, 2vw, 1.75rem);
+  line-height: 1.1;
+}
+.sous-parcours__tete p { max-width: 36rem; font-size: 1rem; color: rgba(255, 255, 255, 0.78); }
 .mandat__note {
   margin-top: clamp(1.75rem, 3vw, 2.5rem);
   max-width: 46rem;
