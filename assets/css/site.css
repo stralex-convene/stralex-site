@@ -584,7 +584,8 @@ a { color: inherit; }
   color: var(--marine);
 }
 .bande__texte { font-size: 1rem; line-height: 1.5; color: var(--texte-doux); }
-.formation { margin-top: clamp(3rem, 6vw, 4.5rem); }
+.formation { margin-top: clamp(3.5rem, 7vw, 5rem); }
+.formation + .bande { margin-top: clamp(3rem, 6vw, 4.5rem); }
 .formation h3 {
   padding-bottom: 1rem;
   border-bottom: 3px solid var(--marine);
