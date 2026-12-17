@@ -23,7 +23,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=6e95c94a">
+  <link rel="stylesheet" href="assets/css/site.css?v=a4f06fa1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Stralex", "url": "https://www.stralex.ca/", "email": "alex@stralex.ca", "image": "https://www.stralex.ca/assets/img/og-stralex.png", "description": "Alex Fournier, ing., MBA, aide les propriétaires de PME et de startups et leur équipe de direction à choisir leurs priorités, à s'organiser pour y arriver et à garder le cap. Montréal.", "areaServed": {"@type": "AdministrativeArea", "name": "Québec"}, "address": {"@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA"}, "founder": {"@type": "Person", "name": "Alex Fournier", "sameAs": ["https://www.linkedin.com/in/alex-fournier-p-eng-mba-41142b3b/"]}, "sameAs": ["https://www.linkedin.com/in/alex-fournier-p-eng-mba-41142b3b/"]}</script>
 </head>
 <body>
@@ -65,7 +65,7 @@
         <p class="heros__intro">J’aide les propriétaires de PME et de startups, avec leur équipe de direction, à choisir où s’en aller, à s’organiser pour y arriver et à garder le cap, mois après mois.</p>
         <div class="heros__actions">
           <a class="bouton bouton--jaune" href="#contact">Discutons de votre situation</a>
-          <a class="bouton bouton--contour-clair" href="#approche">Voir comment je travaille</a>
+          <a class="bouton bouton--contour-clair" href="#mandats">Voir comment je travaille</a>
         </div>
       </div>
       <div class="heros__terrain" aria-hidden="true"></div>
@@ -81,20 +81,27 @@
           <blockquote>« Tout le monde travaille fort, mais pas dans la même direction. »</blockquote>
           <div class="situation__reponse">
             <p>On s’assoit ensemble, on choisit quelques priorités claires et on décide qui s’en occupe.</p>
-            <a class="lien-texte" href="#planifier">Planifier la stratégie</a>
+            <a class="lien-texte" href="#planifier">Planification stratégique</a>
           </div>
         </li>
         <li class="situation">
           <blockquote>« On a fait un plan. Il dort dans un tiroir. »</blockquote>
           <div class="situation__reponse">
-            <p>Je mets en place des rencontres de suivi simples qui font avancer les projets.</p>
-            <a class="lien-texte" href="#action">Passer du plan à l’action</a>
+            <p>On met en place un suivi simple qui fait avancer les projets, et je l’anime avec vous jusqu’à ce que ça roule tout seul.</p>
+            <a class="lien-texte" href="#planifier">Planification stratégique</a>
+          </div>
+        </li>
+        <li class="situation">
+          <blockquote>« On sent que quelque chose accroche, sans pouvoir mettre le doigt dessus. »</blockquote>
+          <div class="situation__reponse">
+            <p>Je fais le diagnostic : je rencontre votre monde, je regarde les chiffres et la façon dont le travail se fait, puis on regarde les constats ensemble.</p>
+            <a class="lien-texte" href="#diagnostic">Diagnostic organisationnel</a>
           </div>
         </li>
         <li class="situation">
           <blockquote>« J’ai besoin d’un bras droit, pas d’une embauche à temps plein. »</blockquote>
           <div class="situation__reponse">
-            <p>Je deviens votre directeur financier ou votre directeur des opérations, à temps partagé.</p>
+            <p>Je deviens votre directeur financier ou votre directeur des opérations, à temps partagé, avec au besoin des spécialistes de mon réseau.</p>
             <a class="lien-texte" href="#temps-partage">Direction à temps partagé</a>
           </div>
         </li>
@@ -135,106 +142,136 @@
       </div>
     </section>
 
-    <section class="section section--marine sombre" aria-labelledby="titre-deroulement">
+    <section class="section section--marine sombre" id="mandats" aria-labelledby="titre-mandats">
       <div class="cadre">
         <div class="section__tete section__tete--cote">
-          <h2 id="titre-deroulement">Comment se déroule un mandat</h2>
-          <p>Chaque type de mandat suit sa propre démarche. En voici deux.</p>
+          <h2 id="titre-mandats">Comment on travaille ensemble</h2>
+          <p>Chaque mandat suit sa propre démarche. Une chose ne change pas : on fait le travail ensemble. Pas de boîte noire : vous voyez le raisonnement à chaque étape, et c’est vous qui décidez.</p>
         </div>
-        <div class="parcours">
-          <div class="parcours__tete">
-            <h3>Planifier la stratégie</h3>
-          </div>
+        <div class="onglets" role="tablist" aria-label="Types de mandats" hidden>
+          <a class="onglet" id="onglet-planifier" href="#planifier" role="tab" aria-controls="planifier">Planification stratégique</a>
+          <a class="onglet" id="onglet-diagnostic" href="#diagnostic" role="tab" aria-controls="diagnostic">Diagnostic organisationnel</a>
+          <a class="onglet" id="onglet-temps-partage" href="#temps-partage" role="tab" aria-controls="temps-partage">Direction à temps partagé</a>
+          <a class="onglet" id="onglet-transaction" href="#transaction" role="tab" aria-controls="transaction">Vendre une entreprise</a>
+        </div>
+        <div class="mandat" id="planifier" role="tabpanel" aria-labelledby="onglet-planifier">
+          <h3 class="mandat__titre">Planification stratégique</h3>
+          <dl class="mandat__resume">
+            <div><dt>Pour qui</dt><dd>L’équipe de direction qui doit choisir ses priorités pour la prochaine année, et s’assurer qu’elles avancent.</dd></div>
+            <div><dt>Ce que vous obtenez</dt><dd>Quelques objectifs clairs, les projets qui y mènent, un responsable pour chacun et un suivi qui tient dans le temps.</dd></div>
+          </dl>
           <ol class="etapes">
-            <li class="etape">
-              <div class="etape__chevron"><h4>On se parle</h4></div>
-              <p>Un premier appel pour comprendre où vous en êtes et ce qui accroche.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>Je prépare</h4></div>
-              <p>Je rencontre les membres de l’équipe et je regarde les chiffres avant de réunir tout le monde.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>On décide</h4></div>
-              <p>En atelier, l’équipe tranche : objectifs, priorités, responsables. J’anime, vous décidez.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>On l’écrit</h4></div>
-              <p>Un plan court et clair, que chacun peut expliquer dans ses mots.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>On suit</h4></div>
-              <p>Je reste avec vous pour la suite. On fait le point régulièrement et on ajuste.</p>
-            </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On se parle</h4></div>
+                <p>Un premier appel pour comprendre où vous en êtes et ce qui accroche.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>Je prépare</h4></div>
+                <p>Je rencontre les membres de l’équipe et je regarde les chiffres avant de réunir tout le monde. Au besoin, je commence par un diagnostic de l’organisation.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On décide</h4></div>
+                <p>En atelier, l’équipe tranche : objectifs, priorités, responsables. J’anime, vous décidez.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On l’écrit</h4></div>
+                <p>Un plan court et clair, que chacun peut expliquer dans ses mots.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On suit</h4></div>
+                <p>On met en place des rencontres de suivi simples et des rôles clairs. Je les anime avec vous jusqu’à ce que ça roule tout seul.</p>
+              </li>
           </ol>
         </div>
-        <div class="parcours">
-          <div class="parcours__tete">
-            <h3>Vendre une entreprise</h3>
-            <p>Vous choisissez jusqu’où on va : le dossier de vente seulement, ou l’accompagnement jusqu’à la signature.</p>
-          </div>
+        <div class="mandat" id="diagnostic" role="tabpanel" aria-labelledby="onglet-diagnostic">
+          <h3 class="mandat__titre">Diagnostic organisationnel</h3>
+          <dl class="mandat__resume">
+            <div><dt>Pour qui</dt><dd>L’entreprise qui sent que quelque chose accroche et veut un regard extérieur avant de décider quoi faire. Aussi offert comme première étape d’une planification stratégique.</dd></div>
+            <div><dt>Ce que vous obtenez</dt><dd>Un portrait clair de ce qui fonctionne, de ce qui bloque et de par où commencer.</dd></div>
+          </dl>
           <ol class="etapes">
-            <li class="etape">
-              <div class="etape__chevron"><h4>Le dossier de vente</h4></div>
-              <p>On monte le dossier qui présente l’entreprise aux acheteurs : son histoire, ses chiffres, ses projections, et un résumé anonyme pour les premiers contacts.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>Corriger les points faibles</h4></div>
-              <p>On règle ce qui ferait baisser le prix ou fuir un acheteur, avant qu’il le voie.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>Un plan pour la suite</h4></div>
-              <p>On montre à l’acheteur où l’entreprise peut aller. Un plan crédible fait monter la valeur.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>Trouver les acheteurs</h4></div>
-              <p>On cible et on approche les bons acheteurs, en toute discrétion.</p>
-            </li>
-            <li class="etape">
-              <div class="etape__chevron"><h4>Négocier</h4></div>
-              <p>Je vous accompagne sur le prix et la structure de la transaction, avec vos avocats et vos fiscalistes.</p>
-            </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On se parle</h4></div>
+                <p>On précise ce qui vous préoccupe et ce que le diagnostic doit éclairer.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>J’écoute</h4></div>
+                <p>Je rencontre les gens, un à un ou en petits groupes.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>J’analyse</h4></div>
+                <p>Je regarde les chiffres, les rôles, les rencontres et la façon dont le travail se fait.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On regarde ensemble</h4></div>
+                <p>Je vous présente ce que je vois, sans filtre, et on valide les constats ensemble.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On priorise</h4></div>
+                <p>On choisit ce qu’il faut régler en premier.</p>
+              </li>
           </ol>
+          <p class="mandat__note">C’est moi qui fais le diagnostic, pas votre équipe. Mais je ne travaille pas dans une boîte noire : vous voyez d’où vient chaque constat.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="mandats" aria-labelledby="titre-mandats">
-      <div class="cadre">
-        <div class="section__tete">
-          <h2 id="titre-mandats">Quatre façons de travailler ensemble</h2>
-        </div>
-        <ul class="mandats">
-        <li class="mandat" id="planifier">
-          <h3>Planifier la stratégie</h3>
-          <dl>
-            <div><dt>Pour qui</dt><dd>L’équipe de direction qui doit choisir ses priorités pour la prochaine année.</dd></div>
-            <div><dt>Ce que vous obtenez</dt><dd>Quelques objectifs clairs, les projets qui y mènent et un responsable pour chacun.</dd></div>
-          </dl>
-        </li>
-        <li class="mandat" id="action">
-          <h3>Passer du plan à l’action</h3>
-          <dl>
-            <div><dt>Pour qui</dt><dd>L’entreprise qui a un plan, mais qui n’avance pas comme prévu.</dd></div>
-            <div><dt>Ce que vous obtenez</dt><dd>Des rencontres de suivi simples, des rôles clairs et des projets qui avancent. Je les anime avec vous jusqu’à ce que ça roule tout seul.</dd></div>
-          </dl>
-        </li>
-        <li class="mandat" id="temps-partage">
-          <h3>Direction à temps partagé</h3>
-          <dl>
+        <div class="mandat" id="temps-partage" role="tabpanel" aria-labelledby="onglet-temps-partage">
+          <h3 class="mandat__titre">Direction à temps partagé</h3>
+          <dl class="mandat__resume">
             <div><dt>Pour qui</dt><dd>L’entreprise qui a besoin d’un directeur financier ou des opérations d’expérience, sans l’embaucher à temps plein.</dd></div>
             <div><dt>Ce que vous obtenez</dt><dd>Budget et prévisions, suivi des résultats, rapports au conseil d’administration, gestion des gros projets.</dd></div>
           </dl>
-        </li>
-        <li class="mandat" id="transaction">
-          <h3>Acheter ou vendre une entreprise</h3>
-          <dl>
-            <div><dt>Pour qui</dt><dd>Le propriétaire qui prépare une vente, ou l’acheteur qui veut savoir dans quoi il s’embarque.</dd></div>
-            <div><dt>Ce que vous obtenez</dt><dd>Un plan pour augmenter la valeur de l’entreprise avant de la vendre, ou un portrait clair de l’entreprise visée avant de l’acheter : opérations, chiffres, risques.</dd></div>
+          <ol class="etapes">
+              <li class="etape">
+                <div class="etape__chevron"><h4>On se parle</h4></div>
+                <p>On précise le besoin : les finances, les opérations, un gros projet à mener.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On définit le rôle</h4></div>
+                <p>Ce que je prends en charge, ce qui reste à l’équipe, et à quel rythme.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>Je m’intègre</h4></div>
+                <p>Je participe à vos rencontres et je travaille avec vos chiffres et votre monde, comme un membre de l’équipe.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>J’amène les renforts</h4></div>
+                <p>Au besoin, des spécialistes de mon réseau en finances, en développement des affaires, en approvisionnement et en intelligence artificielle.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>On ajuste</h4></div>
+                <p>On fait le point régulièrement, et le rôle évolue avec vos besoins.</p>
+              </li>
+          </ol>
+        </div>
+        <div class="mandat" id="transaction" role="tabpanel" aria-labelledby="onglet-transaction">
+          <h3 class="mandat__titre">Vendre une entreprise</h3>
+          <dl class="mandat__resume">
+            <div><dt>Pour qui</dt><dd>Le propriétaire qui prépare la vente de son entreprise.</dd></div>
+            <div><dt>Ce que vous obtenez</dt><dd>Un dossier qui présente bien votre entreprise. Ensuite, vous choisissez jusqu’où on va : le dossier seulement, ou l’accompagnement jusqu’à la signature.</dd></div>
           </dl>
-        </li>
-        </ul>
-        <p class="reseau">Selon le mandat, je m’entoure de spécialistes de mon réseau en finances, en développement des affaires, en approvisionnement et en intelligence artificielle.</p>
+          <ol class="etapes">
+              <li class="etape">
+                <div class="etape__chevron"><h4>Le dossier de vente</h4></div>
+                <p>On monte le dossier qui présente l’entreprise aux acheteurs : son histoire, ses chiffres, ses projections, et un résumé anonyme pour les premiers contacts.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>Corriger les points faibles</h4></div>
+                <p>On règle ce qui ferait baisser le prix ou fuir un acheteur, avant qu’il le voie.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>Un plan pour la suite</h4></div>
+                <p>On montre à l’acheteur où l’entreprise peut aller. Un plan crédible fait monter la valeur.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>Trouver les acheteurs</h4></div>
+                <p>On cible et on approche les bons acheteurs, en toute discrétion.</p>
+              </li>
+              <li class="etape">
+                <div class="etape__chevron"><h4>Négocier</h4></div>
+                <p>Je vous accompagne sur le prix et la structure de la transaction, avec vos avocats et vos fiscalistes.</p>
+              </li>
+          </ol>
+          <p class="mandat__note">Vous achetez plutôt? Je vous aide à voir clair dans l’entreprise visée avant de signer : opérations, chiffres, risques.</p>
+        </div>
       </div>
     </section>
 
@@ -299,5 +336,6 @@
       <p class="pied__legal">© 2026 Stralex inc., Montréal. Tous droits réservés.</p>
     </div>
   </footer>
+  <script src="assets/js/onglets.js?v=3546918b" defer></script>
 </body>
 </html>
