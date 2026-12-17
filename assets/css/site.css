@@ -351,6 +351,21 @@ a { color: inherit; }
 .pilier p { margin-top: 0.75rem; color: var(--texte-doux); max-width: 26rem; }
 
 /* ---------- Déroulement (chevrons) ---------- */
+.parcours + .parcours {
+  margin-top: clamp(3.5rem, 7vw, 5.5rem);
+  padding-top: clamp(2.5rem, 5vw, 3.5rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+.parcours__tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 2.5rem;
+  margin-bottom: 1.75rem;
+}
+.parcours__tete h3 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+.parcours__tete p { max-width: 34rem; font-size: 1rem; color: rgba(255, 255, 255, 0.78); }
+
 .etapes {
   --pointe: 1.4rem;
   display: grid;
@@ -380,7 +395,8 @@ a { color: inherit; }
   line-height: 1;
   color: var(--jaune);
 }
-.etape__chevron h3 {
+.etape__chevron h4 {
+  margin: 0;
   font-family: var(--sans);
   font-size: 1.0625rem;
   font-weight: 600;
