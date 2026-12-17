@@ -531,7 +531,27 @@ a { color: inherit; }
 .apropos h2 { font-size: clamp(2.2rem, 4.2vw, 3.6rem); }
 .apropos__texte p { margin-top: 1.25rem; max-width: var(--mesure); color: var(--texte-doux); }
 .apropos__texte p:first-of-type { margin-top: 1.75rem; }
+.apropos__sous-titre {
+  margin-top: 2.25rem;
+  font-size: clamp(1.4rem, 2vw, 1.65rem);
+}
+.resultats {
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+  max-width: var(--mesure);
+}
+.resultats li {
+  padding-left: 1rem;
+  border-left: 3px solid var(--jaune);
+  color: var(--texte-doux);
+  font-size: 1rem;
+}
+.resultats strong { display: block; color: var(--marine); font-weight: 600; }
 .apropos__mission {
+  margin-top: 2rem !important;
   font-family: var(--serif);
   font-size: clamp(1.4rem, 2.2vw, 1.75rem);
   line-height: 1.25;
