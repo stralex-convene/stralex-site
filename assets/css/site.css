@@ -155,6 +155,16 @@ a { color: inherit; }
   text-decoration-color: var(--jaune);
 }
 .lien-texte:hover { text-decoration-thickness: 3px; }
+/* Zone tactile : les liens de texte et du pied de page gardent leur taille,
+   mais répondent au doigt sur 44 px de haut. */
+.lien-texte, .pied__liens a, .entete__logo, .pied__logo { position: relative; }
+.lien-texte::after, .pied__liens a::after, .entete__logo::after, .pied__logo::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 50%;
+  height: 2.75rem;
+  transform: translateY(-50%);
+}
 
 /* ---------- En-tête ---------- */
 .entete {

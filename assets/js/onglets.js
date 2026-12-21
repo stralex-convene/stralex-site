@@ -1,3 +1,18 @@
+/* Menu mobile : il se referme après un choix, un toucher ailleurs ou la touche Échap. */
+(function () {
+  var menu = document.querySelector('details.menu');
+  if (!menu) return;
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('.menu__panneau a')) menu.open = false;
+  });
+  document.addEventListener('click', function (e) {
+    if (menu.open && !menu.contains(e.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+  });
+})();
+
 /* Onglets des mandats : sans JavaScript, tous les mandats s'affichent l'un sous l'autre. */
 (function () {
   var liste = document.querySelector('.onglets');
