@@ -8,6 +8,8 @@
 
   section.classList.add('avec-onglets');
   liste.hidden = false;
+  var invite = section.querySelector('.onglets__invite');
+  if (invite) invite.hidden = false;
 
   function activer(i, focus) {
     onglets.forEach(function (o, j) {
