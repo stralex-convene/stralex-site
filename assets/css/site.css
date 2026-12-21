@@ -366,7 +366,7 @@ a { color: inherit; }
   margin: 0; padding: 0;
   list-style: none;
 }
-@media (min-width: 860px) { .convictions { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 860px) { .convictions { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 62rem; } }
 .convictions li {
   padding-top: 1.25rem;
   border-top: 4px solid var(--jaune);
@@ -545,6 +545,7 @@ a { color: inherit; }
   font-size: 1rem;
   color: var(--texte-doux);
 }
+.temoignage__contexte { display: block; margin-top: 0.3rem; }
 .temoignage figcaption strong { color: var(--texte); font-weight: 600; }
 
 /* ---------- À propos ---------- */
