@@ -23,7 +23,7 @@
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/site.css?v=d35f655b">
+  <link rel="stylesheet" href="../assets/css/site.css?v=19479359">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Stralex", "url": "https://www.stralex.ca/en/", "email": "alex@stralex.ca", "image": "https://www.stralex.ca/assets/img/og-stralex.png", "description": "Alex Fournier, P.Eng., MBA, helps owners of SMBs and startups and their leadership teams choose their priorities, get organized to reach them and stay on course. Montréal.", "areaServed": {"@type": "AdministrativeArea", "name": "Québec"}, "address": {"@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA"}, "founder": {"@type": "Person", "name": "Alex Fournier", "sameAs": ["https://www.linkedin.com/in/alex-fournier-p-eng-mba-41142b3b/"]}, "sameAs": ["https://www.linkedin.com/in/alex-fournier-p-eng-mba-41142b3b/"]}</script>
 </head>
 <body>
@@ -82,7 +82,7 @@
           <div class="situation__reponse">
             <svg class="situation__fleche" viewBox="0 0 56 16" width="56" height="16" aria-hidden="true" focusable="false"><path d="M1 8h52M46 1.5 53.5 8 46 14.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <p>Often the priorities exist, but they compete with each other. We find what’s really holding back growth, decide between projects, then align roles and resources with those choices.</p>
-            <a class="lien-texte" href="#strategy">Strategy design &amp; execution</a>
+            <p class="situation__liens"><a class="lien-texte" href="#strategy">Strategy design &amp; execution</a></p>
           </div>
         </li>
         <li class="situation">
@@ -90,7 +90,7 @@
           <div class="situation__reponse">
             <svg class="situation__fleche" viewBox="0 0 56 16" width="56" height="16" aria-hidden="true" focusable="false"><path d="M1 8h52M46 1.5 53.5 8 46 14.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <p>A plan loses steam when it lives apart from day-to-day management. We build it into your meetings, with goals for each quarter and an owner for each one.</p>
-            <a class="lien-texte" href="#strategy">Strategy design &amp; execution</a>
+            <p class="situation__liens"><a class="lien-texte" href="#strategy">Strategy design &amp; execution</a></p>
           </div>
         </li>
         <li class="situation">
@@ -98,7 +98,7 @@
           <div class="situation__reponse">
             <svg class="situation__fleche" viewBox="0 0 56 16" width="56" height="16" aria-hidden="true" focusable="false"><path d="M1 8h52M46 1.5 53.5 8 46 14.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <p>The numbers show the symptoms, but the cause is often in the roles, the processes or how decisions get made. I meet your team, check what they tell me against the data, and we validate the findings together.</p>
-            <a class="lien-texte" href="#diagnostic">Organizational diagnostic</a>
+            <p class="situation__liens"><a class="lien-texte" href="#diagnostic">Organizational diagnostic</a></p>
           </div>
         </li>
         <li class="situation">
@@ -106,7 +106,7 @@
           <div class="situation__reponse">
             <svg class="situation__fleche" viewBox="0 0 56 16" width="56" height="16" aria-hidden="true" focusable="false"><path d="M1 8h52M46 1.5 53.5 8 46 14.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <p>Some issues call for an experienced CFO or COO long before they justify a full-time position. I take on that role on a fractional basis, inside your team, with specialists from my network when needed.</p>
-            <a class="lien-texte" href="#fractional">Fractional executive</a>
+            <p class="situation__liens"><a class="lien-texte" href="#fractional">Fractional executive</a></p>
           </div>
         </li>
         <li class="situation">
@@ -114,7 +114,7 @@
           <div class="situation__reponse">
             <svg class="situation__fleche" viewBox="0 0 56 16" width="56" height="16" aria-hidden="true" focusable="false"><path d="M1 8h52M46 1.5 53.5 8 46 14.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <p>A company’s value rests on its numbers, but also on its operations and on how much depends on the owner. I help you see what raises it, what threatens it and what to check before you sign.</p>
-            <a class="lien-texte" href="#transaction">Selling or buying</a>
+            <p class="situation__liens"><a class="lien-texte" href="#selling">Selling your business</a> <a class="lien-texte" href="#buying">Buying a business</a></p>
           </div>
         </li>
         </ul>
@@ -159,83 +159,88 @@
         </div>
         <p class="onglets__invite" hidden>Choose a type of engagement to see how it unfolds.</p>
         <div class="onglets" role="tablist" aria-label="Types of engagements" hidden>
-          <a class="onglet" id="onglet-strategy" href="#strategy" role="tab" aria-controls="strategy">Strategy design &amp; execution</a>
-          <a class="onglet" id="onglet-diagnostic" href="#diagnostic" role="tab" aria-controls="diagnostic">Organizational diagnostic</a>
-          <a class="onglet" id="onglet-fractional" href="#fractional" role="tab" aria-controls="fractional">Fractional executive</a>
-          <a class="onglet" id="onglet-transaction" href="#transaction" role="tab" aria-controls="transaction">Selling or buying</a>
+          <a class="onglet" id="onglet-strategy" href="#strategy" role="tab" aria-controls="strategy"><span>Strategy design &amp; execution</span></a>
+          <a class="onglet" id="onglet-diagnostic" href="#diagnostic" role="tab" aria-controls="diagnostic"><span>Organizational diagnostic</span></a>
+          <a class="onglet" id="onglet-fractional" href="#fractional" role="tab" aria-controls="fractional"><span>Fractional executive</span></a>
+          <a class="onglet" id="onglet-selling" href="#selling" role="tab" aria-controls="selling" data-alias="transaction"><span>Selling your business</span></a>
+          <a class="onglet" id="onglet-buying" href="#buying" role="tab" aria-controls="buying"><span>Buying a business</span></a>
         </div>
         <div class="mandat" id="strategy" role="tabpanel" aria-labelledby="onglet-strategy">
           <h3 class="mandat__titre">Strategy design &amp; execution</h3>
           <dl class="mandat__resume">
-            <div><dt>Who it’s for</dt><dd>The leadership team that needs to choose its priorities for the coming year, and make sure they move forward.</dd></div>
-            <div><dt>What you get</dt><dd>A few clear goals, the projects that lead to them, an owner for each one and follow-up that lasts.</dd></div>
+            <div class="mandat__obtenez"><dt>What you get</dt><dd>A few clear goals, an owner for each one and follow-through that lasts.</dd></div>
+            <div><dt>Who it’s for</dt><dd>Leadership teams with too many priorities, or a plan that isn’t moving.</dd></div>
           </dl>
-
           <ol class="etapes">
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Scoping</strong></div>
-                <p>A first conversation to understand where the business stands, what has already been tried and which decisions need to be made.</p>
+                <p>Where the business stands, what has already been tried and which decisions need to be made.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Preparation</strong></div>
-                <p>I meet each member of the team one on one and analyze the numbers. The real issues are named before the workshop, and the time as a group goes to debating them. If needed, I start with a diagnostic.</p>
+                <p>I meet each member of the team and analyze the numbers, to name the real issues before the workshop.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Decisions</strong></div>
-                <p>In a workshop, the team agrees on the goal, names what stands in the way and chooses where to put its effort. I facilitate, ask the hard questions and bring disagreements into the open.</p>
+                <p>In a workshop, I facilitate and bring out disagreements. The team agrees on the goal, what’s in the way and the projects to lead.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Plan</strong></div>
-                <p>A short document: the goals, the projects, the owners and the first actions, clear enough for everyone to explain in their own words.</p>
+                <p>A short document: goals, projects, owners and first actions. Everyone can explain it in their own words.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Follow-through</strong></div>
-                <p>The plan becomes part of your regular meetings: we measure progress, adjust and choose the next quarter’s priorities. I run them with you until the team takes over.</p>
+                <p>Each quarter, we measure, adjust and choose what’s next. I facilitate until the team takes over.</p>
               </li>
           </ol>
+          <div class="mandat__suite">
+            <p>If needed, we start with an organizational diagnostic.</p>
+            <a class="bouton bouton--contour-clair" href="#contact">Let’s talk about your situation</a>
+          </div>
         </div>
         <div class="mandat" id="diagnostic" role="tabpanel" aria-labelledby="onglet-diagnostic">
           <h3 class="mandat__titre">Organizational diagnostic</h3>
           <dl class="mandat__resume">
-            <div><dt>Who it’s for</dt><dd>The business that keeps circling a problem without pinning down the cause, and wants an outside view before acting. Also offered as the first step of a strategy engagement.</dd></div>
-            <div><dt>What you get</dt><dd>A clear picture of what works, what’s in the way and where to start.</dd></div>
+            <div class="mandat__obtenez"><dt>What you get</dt><dd>A clear picture of what works, what’s in the way and where to start.</dd></div>
+            <div><dt>Who it’s for</dt><dd>Businesses that keep circling a problem without pinning down the cause, and want an outside view before acting.</dd></div>
           </dl>
-
           <ol class="etapes">
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Scoping</strong></div>
-                <p>We clarify what concerns you and the questions the diagnostic needs to answer.</p>
+                <p>What concerns you and the questions the diagnostic needs to answer.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Interviews</strong></div>
-                <p>I meet people, one on one or in small groups, to understand how each of them sees the situation.</p>
+                <p>I meet people, alone or in small groups, to understand how each of them sees the situation.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Analysis</strong></div>
-                <p>I check what I’ve heard against the numbers, the roles, the meetings and how the work gets done.</p>
+                <p>I check what I’ve heard against the numbers, the roles and how the work gets done.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Findings</strong></div>
-                <p>I show you what I see, unfiltered. We discuss it and agree on the causes.</p>
+                <p>I show you what I see, unfiltered, and we agree on the causes.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Priorities</strong></div>
                 <p>Together we choose what to fix first, and what it will take.</p>
               </li>
           </ol>
-          <p class="mandat__note">I do the diagnostic myself, and you see where every finding comes from.</p>
+          <div class="mandat__suite">
+            <p>I do the diagnostic myself, and you see where every finding comes from. It can also be the first step of a strategy engagement.</p>
+            <a class="bouton bouton--contour-clair" href="#contact">Let’s talk about your situation</a>
+          </div>
         </div>
         <div class="mandat" id="fractional" role="tabpanel" aria-labelledby="onglet-fractional">
           <h3 class="mandat__titre">Fractional executive</h3>
           <dl class="mandat__resume">
-            <div><dt>Who it’s for</dt><dd>The business that needs an experienced CFO or COO without hiring one full time.</dd></div>
-            <div><dt>What you get</dt><dd>An experienced executive on your team, sized to your needs: budget and forecasts, performance tracking, board reporting, running major projects.</dd></div>
+            <div class="mandat__obtenez"><dt>What you get</dt><dd>An experienced executive on your team, sized to your needs.</dd></div>
+            <div><dt>Who it’s for</dt><dd>Businesses that need an experienced CFO or COO without hiring one full time.</dd></div>
           </dl>
-
           <ol class="etapes">
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Scoping</strong></div>
-                <p>We clarify the need: finance, operations, a major project to lead.</p>
+                <p>What needs to be taken in hand: finance, operations or a major project.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Role</strong></div>
@@ -243,80 +248,86 @@
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Integration</strong></div>
-                <p>I take part in your meetings and work with your numbers and your people, like a member of the team.</p>
+                <p>I take part in your meetings and carry the files: budget, forecasts, performance tracking, board reporting.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Specialists</strong></div>
-                <p>When needed, I bring in people from my network in finance, business development, procurement and artificial intelligence.</p>
+                <p>When needed, I bring in people from my network to round out the team.</p>
               </li>
               <li class="etape">
                 <div class="etape__chevron"><strong class="etape__titre">Adjustments</strong></div>
                 <p>We check in regularly, and the role evolves with your needs.</p>
               </li>
           </ol>
+          <div class="mandat__suite">
+            <p>My network covers finance, business development, procurement and artificial intelligence.</p>
+            <a class="bouton bouton--contour-clair" href="#contact">Let’s talk about your situation</a>
+          </div>
         </div>
-        <div class="mandat" id="transaction" role="tabpanel" aria-labelledby="onglet-transaction">
-          <h3 class="mandat__titre">Selling or buying</h3>
+        <div class="mandat" id="selling" role="tabpanel" aria-labelledby="onglet-selling">
+          <h3 class="mandat__titre">Selling your business</h3>
           <dl class="mandat__resume">
-            <div><dt>Who it’s for</dt><dd>The owner preparing to sell their business, or the buyer who wants to know what they’re getting into.</dd></div>
-            <div><dt>What you get</dt><dd>For the seller: a company that’s ready to sell and well presented to buyers. For the buyer: a clear picture of the target and what it’s worth.</dd></div>
+            <div class="mandat__obtenez"><dt>What you get</dt><dd>A company that’s ready to sell and well presented to buyers.</dd></div>
+            <div><dt>Who it’s for</dt><dd>Owners preparing to sell their business who want to get fair value for it.</dd></div>
           </dl>
-
-          <div class="sous-parcours">
-            <div class="sous-parcours__tete">
-              <h4>You’re selling</h4>
-              <p>You choose how far we go: the sale package alone, or support all the way to signing.</p>
-            </div>
-            <ol class="etapes">
+          <ol class="etapes">
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">The sale package</strong></div>
-                <p>We put together the package that presents the company to buyers: its story, its numbers, its projections, and an anonymous summary for first contacts.</p>
+                <div class="etape__chevron"><strong class="etape__titre">Sale package</strong></div>
+                <p>The company’s story, numbers and projections, with an anonymous summary for first contacts.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">Fix the weak spots</strong></div>
+                <div class="etape__chevron"><strong class="etape__titre">Weak spots</strong></div>
                 <p>We deal with what would lower the price or scare a buyer away, before the company goes up for sale.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">A plan for what’s next</strong></div>
-                <p>We show buyers where the company can go. A credible plan raises its value.</p>
+                <div class="etape__chevron"><strong class="etape__titre">Growth plan</strong></div>
+                <p>We show where the company can go. A credible plan raises its value.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">Find the buyers</strong></div>
+                <div class="etape__chevron"><strong class="etape__titre">Buyers</strong></div>
                 <p>We target and approach the right buyers, discreetly.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">Negotiate</strong></div>
+                <div class="etape__chevron"><strong class="etape__titre">Negotiation</strong></div>
                 <p>I support you on price and deal structure, alongside your lawyers and tax advisors.</p>
               </li>
-            </ol>
+          </ol>
+          <div class="mandat__suite">
+            <p>You choose how far we go: the sale package alone, or support all the way to signing.</p>
+            <a class="bouton bouton--contour-clair" href="#contact">Let’s talk about your situation</a>
           </div>
-          <div class="sous-parcours">
-            <div class="sous-parcours__tete">
-              <h4>You’re buying</h4>
-              <p>I look at the target company from the inside, before you sign.</p>
-            </div>
-            <ol class="etapes">
+        </div>
+        <div class="mandat" id="buying" role="tabpanel" aria-labelledby="onglet-buying">
+          <h3 class="mandat__titre">Buying a business</h3>
+          <dl class="mandat__resume">
+            <div class="mandat__obtenez"><dt>What you get</dt><dd>A clear picture of the target company and what it’s worth.</dd></div>
+            <div><dt>Who it’s for</dt><dd>Buyers who want to know what they’re getting into before they sign.</dd></div>
+          </dl>
+          <ol class="etapes">
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">Why buy</strong></div>
-                <p>We clarify what the acquisition needs to bring you and where it can create value.</p>
+                <div class="etape__chevron"><strong class="etape__titre">Intent</strong></div>
+                <p>What the acquisition needs to bring you and where it can create value.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">The numbers</strong></div>
+                <div class="etape__chevron"><strong class="etape__titre">Numbers</strong></div>
                 <p>What the company really earns, what it’s worth and how to finance the purchase.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">The operations</strong></div>
-                <p>How the company runs day to day: the organization, key roles, on-time delivery, customer satisfaction.</p>
+                <div class="etape__chevron"><strong class="etape__titre">Operations</strong></div>
+                <p>How the company runs day to day: key roles, on-time delivery, customer satisfaction.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">Does the plan hold up?</strong></div>
-                <p>We check whether your plan for the company is realistic and what could get expensive after the purchase.</p>
+                <div class="etape__chevron"><strong class="etape__titre">Plan</strong></div>
+                <p>We check whether your plan is realistic, and what could get expensive after the purchase.</p>
               </li>
               <li class="etape">
-                <div class="etape__chevron"><strong class="etape__titre">After signing</strong></div>
+                <div class="etape__chevron"><strong class="etape__titre">After the purchase</strong></div>
                 <p>If needed, I stay on to put the plan into action, for example as your fractional COO.</p>
               </li>
-            </ol>
+          </ol>
+          <div class="mandat__suite">
+            <p>I look at the company from the inside: the operations as much as the numbers.</p>
+            <a class="bouton bouton--contour-clair" href="#contact">Let’s talk about your situation</a>
           </div>
         </div>
       </div>
@@ -477,6 +488,6 @@
       <p class="pied__legal">© 2026 Stralex Inc., Montréal. All rights reserved.</p>
     </div>
   </footer>
-  <script src="../assets/js/onglets.js?v=0734563a" defer></script>
+  <script src="../assets/js/onglets.js?v=5ede407d" defer></script>
 </body>
 </html>

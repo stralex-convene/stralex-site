@@ -37,7 +37,7 @@
   }
 
   function indexDe(id) {
-    for (var i = 0; i < panneaux.length; i++) if (panneaux[i].id === id) return i;
+    for (var i = 0; i < panneaux.length; i++) if (panneaux[i].id === id || (id && onglets[i].dataset.alias === id)) return i;
     return -1;
   }
 
